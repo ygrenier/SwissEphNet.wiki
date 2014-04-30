@@ -6,7 +6,7 @@ This project is an Astrodienst Swiss Ephemeris (http://www.astro.com/swisseph/) 
 
 Our first step is to convert the C source code to C#, and provide some conversions from C like string format.
 
-[[C code conversion|c-conversion]].
+[[C code conversion|c-code-conversion]].
 
 # Seconds steps
 
