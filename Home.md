@@ -26,3 +26,4 @@ Last code source of Swiss Ephemeris from ftp://ftp.astro.ch/pub/swisseph/.
 
 The NASA JPL resouces : http://www.jpl.nasa.gov/, http://ssd.jpl.nasa.gov/.
 
+Minor planet names : <http://www.minorplanetcenter.net/iau/lists/MPNames.html>.
