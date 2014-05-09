@@ -35,7 +35,7 @@ using (var sweph = new SwissEphNet.SwissEph()) {
 }
 ```
 
-For more information [[read this page|loading-file]].
+For more information [[read this page|Loading-file]].
 
 # Firsts steps
 
