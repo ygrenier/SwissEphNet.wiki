@@ -10,6 +10,8 @@ Or you can download the binaries in [the last release](https://github.com/ygreni
 
 SwissEphNet is a Portable Class Library with support for .Net 4+, Silverlight 5, Windows Phone 8, Windows Store apps, Xamarin.Android and Xamarin.iOS.
 
+Read [FAQ](FAQ) for some usage informations.
+
 ## Create an instance
 
 SwissEphNet.SwissEph is ```IDisposable``` so you can use it with an ```using``` statement.
